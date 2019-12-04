@@ -6,6 +6,8 @@ This assumes that:
 2. You have already provisioned a database. You can use the free database, but if you are expecting more than 10k rows, you must use a paid tier. Be aware that the number of rows depends on the number of questions and the number of users you are expecting. The expected number of rows is users⨯questions+2⨯users. So, if you have 100 users and 50 questions, you should be expecting about 5200 rows (100⨯50=5000 rows for the questions and another 100+100=200 rows for the votes and receipts)
 3. You have created a new reddit application.
 
+***
+
 1. Click on the deploy button.
 2. Click on "Log in"
 3. Choose an unique app name, for example reddit-YOUR_SUBREDDIT-survey-CURRENT_YEAR. This is going to be the url of your site, e.g. https://reddit-yoursubreddit-survey-2020.herokuapp.com/
